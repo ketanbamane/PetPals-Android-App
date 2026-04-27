@@ -15,6 +15,8 @@
 * **UI/UX:** XML, Material Design Components
 * **Tools:** Android Studio, Git
 
+  NOTE:- For access Admin Dashbord of Application use username:-admin password:-admin
+
 ## 📄 Project Documentation
 The complete project report (Black Book) including System Design, UML Diagrams, and Testing details is available here:
 [View Black Book](./Documentation/PetPals_Black_Book.pdf)
