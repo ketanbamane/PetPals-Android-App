@@ -19,7 +19,7 @@
 
 ## 📄 Project Documentation
 The complete project report (Black Book) including System Design, UML Diagrams, and Testing details is available here:
-[View Black Book](./Documentation/PetPals_Black_Book.pdf)
+[View Black Book](./PetPalsApp_Report.pdf)
 
 ## 👨‍💻 Developer
 **Ketan Bamane**
