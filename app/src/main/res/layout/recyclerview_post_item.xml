@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardBackgroundColor="#E3F2FD"
+    android:layout_margin="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Top row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgVetProfile"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/gallery"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/txtVetName"
+                android:text="Dr Vet"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <!-- Content -->
+
+        <!-- Post Image -->
+        <TextView
+            android:id="@+id/txtContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/black"
+            android:text="Post content" />
+
+        <ImageView
+            android:id="@+id/imgPost"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="6dp"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:visibility="gone"/>
+
+        <!-- Vet Actions -->
+        <LinearLayout
+            android:id="@+id/layoutVetActions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:visibility="gone"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btnEdit"
+                android:text="Edit"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:text="Delete"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnDraft"
+                android:text="Draft"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/layoutLikesComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start"
+            android:layout_marginTop="8dp">
+
+            <ImageView
+                android:id="@+id/btnLike"
+                android:text="Like"
+                android:src="@drawable/like"
+                android:layout_width="42dp"
+                android:layout_height="42dp"/>
+
+            <TextView
+                android:id="@+id/txtLikesCount"
+                android:text="0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"/>
+
+            <ImageView
+                android:id="@+id/btnComment"
+                android:text="Comment"
+                android:src="@drawable/chat"
+                android:layout_marginStart="16dp"
+                android:layout_width="42dp"
+                android:layout_height="42dp"/>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

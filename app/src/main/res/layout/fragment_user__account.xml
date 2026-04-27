@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".User_Account"
+    android:padding="10dp"
+    android:background="@color/frade_white"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_gravity="center">
+
+<FrameLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <!-- TODO: Update blank fragment layout -->
+<androidx.cardview.widget.CardView
+    android:layout_marginTop="20dp"
+    android:layout_width="100dp"
+    app:cardCornerRadius="100dp"
+    app:cardBackgroundColor="@color/frade_white"
+    android:layout_height="100dp">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/proImg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="MissingClass"
+            android:src="@drawable/gallery"/>
+
+    </FrameLayout>
+</androidx.cardview.widget.CardView>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fb_PPsetting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_settings_24"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="setting"
+        app:srcCompat="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/light_blue"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="60dp"/>
+</FrameLayout>
+    <TextView
+        android:id="@+id/txtusername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:text="username"/>
+
+
+</LinearLayout>

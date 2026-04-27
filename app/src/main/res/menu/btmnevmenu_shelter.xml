@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item
+    android:title="HOME"
+    android:icon="@drawable/pet_shop_home"
+    android:id="@+id/home"/>
+    <item
+        android:title="ADOPT"
+        android:icon="@drawable/adopt_pet_request"
+        android:id="@+id/requests"/>
+    <item
+        android:title="ADD"
+        android:icon="@drawable/vet_icon"
+        android:id="@+id/addList"/>
+    <item
+        android:title="PROFILE"
+        android:icon="@drawable/usericon"
+        android:id="@+id/profile"/>
+    <item
+        android:title="REEL"
+        android:icon="@drawable/reel"
+        android:id="@+id/reels"/>
+
+</menu>

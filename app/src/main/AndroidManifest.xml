@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/final_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/final_logo"
+        android:supportsRtl="true"
+        android:requestLegacyExternalStorage="true"
+        android:theme="@style/Theme.PetPalsApp">
+
+        <meta-data
+            android:name="com.razorpay.ApiKey"
+            android:value="rzp_test_RzTVizpBdPQJoH" />
+
+        <activity
+            android:name=".AdminDashBoard"
+            android:exported="false" />
+
+        <activity
+            android:name=".AppFlashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ReelsDashboard" android:exported="false" />
+        <activity android:name=".ReelsFlash" android:exported="false" />
+
+        <receiver android:name=".AppointmentActionReceiver" android:exported="false" />
+
+        <activity android:name=".FlashScreenVet" android:exported="false" />
+        <activity android:name=".VetsPageusers" android:exported="false" />
+        <activity android:name=".ForgotPasswordPage" android:exported="false" />
+        <activity android:name=".SheltersPage" android:exported="false" />
+        <activity android:name=".VeterinarianPage" android:exported="false" />
+        <activity android:name=".AdopterPage" android:exported="false" />
+        <activity android:name=".RegisterPage" android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".LoginPage" android:exported="true" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.petpalsapp.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

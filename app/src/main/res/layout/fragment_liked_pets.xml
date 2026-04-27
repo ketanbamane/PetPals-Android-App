@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LikedPets">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/frade_white"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:background="@color/frade_white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp"
+            android:textColor="@color/Like"
+            android:text="“Heart it today❤️, hug it tomorrow🙌. Complete your WISH LIST!🙌"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/LikedPet"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/formOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/adoptionFormCard"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/frade_white"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="20dp"
+        app:contentPadding="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:padding="10dp"
+            android:background="@drawable/gradient_one"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ADOPTION FORM"
+                android:textSize="20dp"
+                android:layout_marginBottom="20dp"
+                android:textColor="@color/white"
+                android:textStyle="italic" />
+
+            <EditText
+                android:id="@+id/form_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/input_frame"
+                android:padding="10dp"
+                android:layout_marginBottom="15dp"
+                android:hint="Email" />
+
+            <EditText
+                android:id="@+id/form_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/input_frame"
+                android:layout_marginBottom="15dp"
+                android:padding="10dp"
+                android:hint="Phone" />
+
+            <EditText
+                android:id="@+id/form_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/input_frame"
+                android:layout_marginBottom="15dp"
+                android:padding="10dp"
+                android:hint="Location" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select Payment Mode:"
+                android:textColor="@color/white"
+                android:layout_marginBottom="5dp"/>
+
+            <Spinner
+                android:id="@+id/PayMethods"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/input_frame"
+                android:layout_marginBottom="20dp"
+                android:entries="@array/payments" />
+
+            <Button
+                android:id="@+id/form_submit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

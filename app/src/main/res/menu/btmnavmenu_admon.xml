@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="USERS"
+        android:icon="@drawable/pet_shop_home"
+        android:id="@+id/users"/>
+    <item
+        android:title="SHELTERS"
+        android:icon="@drawable/adopt_pet_request"
+        android:id="@+id/shelters"/>
+    <item
+        android:title="VETS"
+        android:icon="@drawable/petlike"
+        android:id="@+id/vets"/>
+
+
+</menu>

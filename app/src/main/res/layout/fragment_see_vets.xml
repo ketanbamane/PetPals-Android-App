@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="10dp"
+    android:background="@drawable/gradient_one"
+    android:orientation="vertical"
+    tools:context=".SeeVets">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="1">
+        <Button
+            android:id="@+id/shelter1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_column="0"
+            android:layout_row="0"
+            android:text="Approved Vets"
+            android:textSize="18sp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"/>
+        <Button
+            android:id="@+id/Request"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:padding="10dp"
+            android:layout_column="1"
+            android:layout_row="0"
+            android:text="Requests"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"/>
+        <Button
+            android:id="@+id/Blocked"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:padding="10dp"
+            android:layout_column="2"
+            android:layout_row="0"
+            android:text="Blocked"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"/>
+
+
+    </GridLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:paddingTop="10dp"
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/noData"
+        android:visibility="gone"
+        android:gravity="center">
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lottieAnim"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            app:lottie_rawRes="@raw/play"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="No Request"
+            android:textColor="@color/white"
+            android:textStyle="italic"/>
+    </LinearLayout>
+
+</LinearLayout>

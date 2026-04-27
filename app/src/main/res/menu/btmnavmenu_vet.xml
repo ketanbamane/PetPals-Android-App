@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:title="HOME"
+        android:icon="@drawable/pet_shop_home"
+        android:id="@+id/homes"/>
+    <item
+        android:title="Today"
+        android:icon="@drawable/medical"
+        android:id="@+id/todays"/>
+    <item
+        android:title="Appointment"
+        android:icon="@drawable/appointment"
+        android:id="@+id/requestss"/>
+    <item
+        android:title="Articel"
+        android:icon="@drawable/article"
+        android:id="@+id/artical"/>
+
+</menu>

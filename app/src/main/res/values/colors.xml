@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">	#FF2400</color>
+    <color name="frade_white">#f1eeec</color>
+    <color name="light_blue">#8e86e8</color>
+    <color name="frade_black">#8A000000</color>
+
+    <color name="lighGray">#D1D1D1D1</color>
+    <color name="darkGray">#858585</color>
+    <color name="colorPrimary">#B618D1</color>
+
+    <color name="Like">#ED4956</color>
+
+    <color name="green">#4CAF50</color>       <!-- Accept button --><!-- Reject button -->
+    <color name="blue">#2196F3</color>        <!-- Status text -->
+
+    <color name="orange">#F57C00</color>
+</resources>

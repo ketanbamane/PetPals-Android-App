@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">PetPalsApp</string>
+
+    <string-array name="user_role">
+        <item> Select user Role</item>
+        <item>Adopter</item>
+        <item>Shelter</item>
+        <item>Vet</item>
+    </string-array>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="pet_type">
+        <item>Which pet do you have?</item>
+        <item>Dog</item>
+        <item>Cat</item>
+        <item>Rabbit</item>
+        <item>Parrot</item>
+        <item>Others</item>
+    </string-array>
+
+    <string-array name="payments">
+        <item>How do you Pay?</item>
+        <item>Online Payment</item>
+        <item>Cash on Adoption</item>
+
+    </string-array>
+
+
+</resources>
